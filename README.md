@@ -22,3 +22,4 @@
 * [Day 14](https://github.com/michaelliao/awesome-python3-webapp/tree/day-14)
 * [Day 15](https://github.com/michaelliao/awesome-python3-webapp/tree/day-15)
 * [Day 16](https://github.com/michaelliao/awesome-python3-webapp/tree/day-16)
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
